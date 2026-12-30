@@ -1,19 +1,26 @@
-# Luma Studio (Mac)
+# Luma Studio
 
-Mac için çok kanallı video kurgu programı. İnternetsiz çalışır. Deneme sürümüdür.
+Windows ve Mac için çok kanallı video kurgu programı. Videoların bilgisayarında işlenir. Deneme sürümüdür.
 
 ## İndir
 
-Sürüm: 0.9.6. Dosyalar yaklaşık 1 GB. GitHub hesabı gerekmez.
+Sürüm: 0.9.7. Dosyalar yaklaşık 1 GB. GitHub hesabı gerekmez.
 
 | İndir | Kime |
 |---|---|
-| **[Apple Silicon için indir](https://github.com/devrangazioglu/luma-studio-mac/raw/main/Luma-Studio-0.9.6-Mac-AppleSilicon.tar.xz)** | M1, M2, M3, M4, M5 işlemcili Mac |
-| **[Intel için indir](https://github.com/devrangazioglu/luma-studio-mac/raw/main/Luma-Studio-0.9.6-Mac-Intel.tar.xz)** | Intel işlemcili Mac |
+| **[Windows için indir](https://github.com/devrangazioglu/luma-studio-mac/raw/main/Luma-Studio-0.9.7-Windows-Kurulum.exe)** | Windows 10 ve 11, 64 bit |
+| **[Apple Silicon için indir](https://github.com/devrangazioglu/luma-studio-mac/raw/main/Luma-Studio-0.9.7-Mac-AppleSilicon.tar.xz)** | M1, M2, M3, M4, M5 işlemcili Mac |
+| **[Intel için indir](https://github.com/devrangazioglu/luma-studio-mac/raw/main/Luma-Studio-0.9.7-Mac-Intel.tar.xz)** | Intel işlemcili Mac |
 
-Hangisi olduğunu bilmiyorsan: Apple menüsü → Bu Mac Hakkında. "Çip" satırında "Apple M…" yazıyorsa ilk dosya.
+Hangi Mac olduğunu bilmiyorsan: Apple menüsü → Bu Mac Hakkında. "Çip" satırında "Apple M…" yazıyorsa Apple Silicon.
 
-## Aç
+## Windows'ta aç
+
+1. İnen dosyayı aç.
+2. "Windows bilgisayarınızı korudu" yazarsa "Ek bilgi", sonra "Yine de çalıştır"a bas (programın yayıncı imzası henüz yok).
+3. Kurulum bitince masaüstünden aç.
+
+## Mac'te aç
 
 1. İnen dosyaya çift tıkla. "Luma-Studio" klasörü çıkar; onu İndirilenler'de bırak.
 2. Terminal'i aç, şu satırı yapıştırıp Enter'a bas (programın Apple imzası henüz yok):
@@ -23,4 +30,8 @@ Hangisi olduğunu bilmiyorsan: Apple menüsü → Bu Mac Hakkında. "Çip" satı
    ```
 3. Klasördeki **Luma Studio**'ya çift tıkla.
 
-Eski sürüm varsa önce Luma Studio'yu kapat ve İndirilenler'deki eski "Luma-Studio" klasörünü sil. O klasörün içine proje kaydettiysen önce onu başka yere taşı.
+## Güncelleme
+
+0.9.7'den sonra yeniden kurman gerekmez: program yeni sürümü kendisi indirir, "Güncelle" düğmesi çıkar.
+
+0.9.6 ya da daha eskisi varsa bu sürümü bir kez elle kur. Mac'te önce Luma Studio'yu kapat ve İndirilenler'deki eski "Luma-Studio" klasörünü sil. O klasörün içine proje kaydettiysen önce onu başka yere taşı.
