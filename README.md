@@ -4,12 +4,12 @@ Mac için çok kanallı video kurgu programı. İnternetsiz çalışır. Deneme 
 
 ## İndir
 
-Sürüm: 0.9.4 (dosyalar şu an yükleniyor, bağlantılar kısa süre sonra açılacak). Dosyalar yaklaşık 1 GB. GitHub hesabı gerekmez.
+Sürüm: 0.9.5. Dosyalar yaklaşık 1 GB. GitHub hesabı gerekmez.
 
 | İndir | Kime |
 |---|---|
-| **[Apple Silicon için indir](https://github.com/devrangazioglu/luma-studio-mac/raw/main/Luma-Studio-0.9.4-Mac-AppleSilicon.tar.xz)** | M1, M2, M3, M4, M5 işlemcili Mac |
-| **[Intel için indir](https://github.com/devrangazioglu/luma-studio-mac/raw/main/Luma-Studio-0.9.4-Mac-Intel.tar.xz)** | Intel işlemcili Mac |
+| **[Apple Silicon için indir](https://github.com/devrangazioglu/luma-studio-mac/raw/main/Luma-Studio-0.9.5-Mac-AppleSilicon.tar.xz)** | M1, M2, M3, M4, M5 işlemcili Mac |
+| **[Intel için indir](https://github.com/devrangazioglu/luma-studio-mac/raw/main/Luma-Studio-0.9.5-Mac-Intel.tar.xz)** | Intel işlemcili Mac |
 
 Hangisi olduğunu bilmiyorsan: Apple menüsü → Bu Mac Hakkında. "Çip" satırında "Apple M…" yazıyorsa ilk dosya.
 
