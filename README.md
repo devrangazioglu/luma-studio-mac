@@ -2,7 +2,7 @@
 
 Windows ve Mac için çok kanallı video kurgu programı. Videoların bilgisayarında işlenir. Deneme sürümüdür.
 
-Tanıtım sitesi: https://luma-studio.lumastudio-app.workers.dev
+Tanıtım sitesi: https://luma.degeo.com.tr
 
 ## İndir
 
