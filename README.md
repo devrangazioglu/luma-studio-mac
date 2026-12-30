@@ -2,6 +2,8 @@
 
 Windows ve Mac için çok kanallı video kurgu programı. Videoların bilgisayarında işlenir. Deneme sürümüdür.
 
+Tanıtım sitesi: https://luma-studio.lumastudio-app.workers.dev
+
 ## İndir
 
 Sürüm: 0.9.7. Dosyalar yaklaşık 1 GB. GitHub hesabı gerekmez.
