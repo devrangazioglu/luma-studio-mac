@@ -34,6 +34,6 @@ Hangi Mac olduğunu bilmiyorsan: Apple menüsü → Bu Mac Hakkında. "Çip" sat
 
 ## Güncelleme
 
-0.9.21'den sonra yeniden kurman gerekmez: program yeni sürümü kendisi indirir, "Güncelle" düğmesi çıkar.
+0.9.7'den sonra yeniden kurman gerekmez: program yeni sürümü kendisi indirir, "Güncelle" düğmesi çıkar.
 
 0.9.6 ya da daha eskisi varsa bu sürümü bir kez elle kur. Mac'te önce Luma Studio'yu kapat ve İndirilenler'deki eski "Luma-Studio" klasörünü sil. O klasörün içine proje kaydettiysen önce onu başka yere taşı.
