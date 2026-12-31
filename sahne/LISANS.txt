@@ -1,0 +1,5 @@
+Luma Studio sahne anlama paketi / Luma Studio scene pack
+
+SigLIP 2 base patch16-224, Google. Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
+Kaynak / source: https://huggingface.co/google/siglip2-base-patch16-224 , ONNX: https://huggingface.co/onnx-community/siglip2-base-patch16-224-ONNX
+Değişiklikler / changes: ağırlıklar 4 ve 8 bite indirildi, sözcük tablosu Latin, Kiril, Yunan ve Arap yazılarına küçültüldü, dosyalar parçalara bölündü.
